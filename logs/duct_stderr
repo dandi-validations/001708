@@ -1,0 +1,133 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:26:45,997 [    INFO] Validating 101 files
+2026-12-21 20:26:56,033 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,078 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,313 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,325 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,391 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,499 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,658 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,713 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:56,885 [    INFO] [1/101] sub-rat-70/sub-rat-70_ses-2.nwb: 1 issue
+2026-12-21 20:26:56,887 [    INFO] [2/101] sub-rat-70/sub-rat-70_ses-1.nwb: 1 issue
+2026-12-21 20:26:56,887 [    INFO] [3/101] sub-rat-7/sub-rat-7_ses-1.nwb: 1 issue
+2026-12-21 20:26:56,887 [    INFO] [4/101] sub-rat-16/sub-rat-16_ses-1.nwb: 1 issue
+2026-12-21 20:26:57,014 [    INFO] [5/101] sub-rat-20/sub-rat-20_ses-1.nwb: 1 issue
+2026-12-21 20:26:57,044 [    INFO] [6/101] sub-rat-23/sub-rat-23_ses-1.nwb: 1 issue
+2026-12-21 20:26:57,285 [    INFO] [7/101] sub-rat-56/sub-rat-56_ses-1.nwb: 1 issue
+2026-12-21 20:26:57,378 [    INFO] [8/101] sub-rat-49/sub-rat-49_ses-1.nwb: 1 issue
+2026-12-21 20:26:59,039 [    INFO] [9/101] sub-rat-54/sub-rat-54_ses-2.nwb: 1 issue
+2026-12-21 20:26:59,260 [    INFO] [10/101] sub-rat-54/sub-rat-54_ses-3.nwb: 1 issue
+2026-12-21 20:26:59,436 [    INFO] [11/101] sub-rat-64/sub-rat-64_ses-1.nwb: 1 issue
+2026-12-21 20:26:59,489 [    INFO] [12/101] sub-rat-52/sub-rat-52_ses-1.nwb: 1 issue
+2026-12-21 20:26:59,579 [    INFO] [13/101] sub-rat-64/sub-rat-64_ses-2.nwb: 1 issue
+2026-12-21 20:26:59,595 [    INFO] [14/101] sub-rat-12/sub-rat-12_ses-1.nwb: 1 issue
+2026-12-21 20:26:59,617 [    INFO] [15/101] sub-rat-54/sub-rat-54_ses-1.nwb: 1 issue
+2026-12-21 20:26:59,749 [    INFO] [16/101] sub-rat-4/sub-rat-4_ses-1.nwb: 1 issue
+2026-12-21 20:27:00,708 [    INFO] [17/101] sub-rat-25/sub-rat-25_ses-1.nwb: 1 issue
+2026-12-21 20:27:01,191 [    INFO] [18/101] sub-rat-6/sub-rat-6_ses-1.nwb: 1 issue
+2026-12-21 20:27:01,826 [    INFO] [19/101] sub-rat-48/sub-rat-48_ses-1.nwb: 1 issue
+2026-12-21 20:27:01,965 [    INFO] [20/101] sub-rat-30/sub-rat-30_ses-1.nwb: 1 issue
+2026-12-21 20:27:02,182 [    INFO] [21/101] sub-rat-19/sub-rat-19_ses-1.nwb: 1 issue
+2026-12-21 20:27:02,189 [    INFO] [22/101] sub-rat-8/sub-rat-8_ses-1.nwb: 1 issue
+2026-12-21 20:27:02,238 [    INFO] [23/101] sub-rat-75/sub-rat-75_ses-1.nwb: 1 issue
+2026-12-21 20:27:02,630 [    INFO] [24/101] sub-rat-71/sub-rat-71_ses-1.nwb: 1 issue
+2026-12-21 20:27:02,999 [    INFO] [25/101] sub-rat-71/sub-rat-71_ses-2.nwb: 1 issue
+2026-12-21 20:27:03,379 [    INFO] [26/101] sub-rat-11/sub-rat-11_ses-1.nwb: 1 issue
+2026-12-21 20:27:03,776 [    INFO] [27/101] sub-rat-28/sub-rat-28_ses-1.nwb: 1 issue
+2026-12-21 20:27:04,383 [    INFO] [28/101] sub-rat-42/sub-rat-42_ses-1.nwb: 1 issue
+2026-12-21 20:27:04,460 [    INFO] [29/101] sub-rat-79/sub-rat-79_ses-1.nwb: 1 issue
+2026-12-21 20:27:04,629 [    INFO] [30/101] sub-rat-27/sub-rat-27_ses-1.nwb: 1 issue
+2026-12-21 20:27:04,785 [    INFO] [31/101] sub-rat-55/sub-rat-55_ses-1.nwb: 1 issue
+2026-12-21 20:27:04,934 [    INFO] [32/101] sub-rat-44/sub-rat-44_ses-1.nwb: 1 issue
+2026-12-21 20:27:05,356 [    INFO] [33/101] sub-rat-69/sub-rat-69_ses-1.nwb: 1 issue
+2026-12-21 20:27:05,679 [    INFO] [34/101] sub-rat-69/sub-rat-69_ses-2.nwb: 1 issue
+2026-12-21 20:27:05,994 [    INFO] [35/101] sub-rat-33/sub-rat-33_ses-1.nwb: 1 issue
+2026-12-21 20:27:06,599 [    INFO] [36/101] sub-rat-77/sub-rat-77_ses-1.nwb: 1 issue
+2026-12-21 20:27:06,792 [    INFO] [37/101] sub-rat-67/sub-rat-67_ses-1.nwb: 1 issue
+2026-12-21 20:27:07,071 [    INFO] [38/101] sub-rat-67/sub-rat-67_ses-2.nwb: 1 issue
+2026-12-21 20:27:07,269 [    INFO] [39/101] sub-rat-81/sub-rat-81_ses-1.nwb: 1 issue
+2026-12-21 20:27:07,503 [    INFO] [40/101] sub-rat-36/sub-rat-36_ses-1.nwb: 1 issue
+2026-12-21 20:27:07,917 [    INFO] [41/101] sub-rat-65/sub-rat-65_ses-1.nwb: 1 issue
+2026-12-21 20:27:08,153 [    INFO] [42/101] sub-rat-65/sub-rat-65_ses-2.nwb: 1 issue
+2026-12-21 20:27:08,422 [    INFO] [43/101] sub-rat-73/sub-rat-73_ses-1.nwb: 1 issue
+2026-12-21 20:27:08,815 [    INFO] [44/101] sub-rat-14/sub-rat-14_ses-1.nwb: 1 issue
+2026-12-21 20:27:09,238 [    INFO] [45/101] sub-rat-74/sub-rat-74_ses-1.nwb: 1 issue
+2026-12-21 20:27:09,394 [    INFO] [46/101] sub-rat-68/sub-rat-68_ses-1.nwb: 1 issue
+2026-12-21 20:27:09,696 [    INFO] [47/101] sub-rat-68/sub-rat-68_ses-2.nwb: 1 issue
+2026-12-21 20:27:09,954 [    INFO] [48/101] sub-rat-18/sub-rat-18_ses-1.nwb: 1 issue
+2026-12-21 20:27:10,254 [    INFO] [49/101] sub-rat-31/sub-rat-31_ses-1.nwb: 1 issue
+2026-12-21 20:27:10,499 [    INFO] [50/101] sub-rat-37/sub-rat-37_ses-1.nwb: 1 issue
+2026-12-21 20:27:10,731 [    INFO] [51/101] sub-rat-13/sub-rat-13_ses-1.nwb: 1 issue
+2026-12-21 20:27:11,478 [    INFO] [52/101] sub-rat-61/sub-rat-61_ses-1.nwb: 1 issue
+2026-12-21 20:27:11,536 [    INFO] [53/101] sub-rat-9/sub-rat-9_ses-1.nwb: 1 issue
+2026-12-21 20:27:11,708 [    INFO] [54/101] sub-rat-22/sub-rat-22_ses-1.nwb: 1 issue
+2026-12-21 20:27:12,100 [    INFO] [55/101] sub-rat-38/sub-rat-38_ses-1.nwb: 1 issue
+2026-12-21 20:27:12,635 [    INFO] [56/101] sub-rat-63/sub-rat-63_ses-3.nwb: 1 issue
+2026-12-21 20:27:12,841 [    INFO] [57/101] sub-rat-76/sub-rat-76_ses-1.nwb: 1 issue
+2026-12-21 20:27:13,024 [    INFO] [58/101] sub-rat-63/sub-rat-63_ses-2.nwb: 1 issue
+2026-12-21 20:27:13,102 [    INFO] [59/101] sub-rat-63/sub-rat-63_ses-1.nwb: 1 issue
+2026-12-21 20:27:13,909 [    INFO] [60/101] sub-rat-39/sub-rat-39_ses-1.nwb: 1 issue
+2026-12-21 20:27:14,273 [    INFO] [61/101] sub-rat-57/sub-rat-57_ses-1.nwb: 1 issue
+2026-12-21 20:27:14,366 [    INFO] [62/101] sub-rat-72/sub-rat-72_ses-1.nwb: 1 issue
+2026-12-21 20:27:14,640 [    INFO] [63/101] sub-rat-57/sub-rat-57_ses-2.nwb: 1 issue
+2026-12-21 20:27:14,829 [    INFO] [64/101] sub-rat-15/sub-rat-15_ses-1.nwb: 1 issue
+2026-12-21 20:27:14,897 [    INFO] [65/101] sub-rat-35/sub-rat-35_ses-1.nwb: 1 issue
+2026-12-21 20:27:15,624 [    INFO] [66/101] sub-rat-58/sub-rat-58_ses-2.nwb: 1 issue
+2026-12-21 20:27:15,831 [    INFO] [67/101] sub-rat-58/sub-rat-58_ses-1.nwb: 1 issue
+2026-12-21 20:27:15,989 [    INFO] [68/101] sub-rat-29/sub-rat-29_ses-1.nwb: 1 issue
+2026-12-21 20:27:16,621 [    INFO] [69/101] sub-rat-80/sub-rat-80_ses-1.nwb: 1 issue
+2026-12-21 20:27:16,846 [    INFO] [70/101] sub-rat-26/sub-rat-26_ses-1.nwb: 1 issue
+2026-12-21 20:27:16,885 [    INFO] [71/101] sub-rat-80/sub-rat-80_ses-2.nwb: 1 issue
+2026-12-21 20:27:17,106 [    INFO] [72/101] sub-rat-1/sub-rat-1_ses-1.nwb: 1 issue
+2026-12-21 20:27:17,265 [    INFO] [73/101] sub-rat-3/sub-rat-3_ses-1.nwb: 1 issue
+2026-12-21 20:27:17,915 [    INFO] [74/101] sub-rat-34/sub-rat-34_ses-1.nwb: 1 issue
+2026-12-21 20:27:18,220 [    INFO] [75/101] sub-rat-45/sub-rat-45_ses-1.nwb: 1 issue
+2026-12-21 20:27:18,793 [    INFO] [76/101] sub-rat-59/sub-rat-59_ses-1.nwb: 1 issue
+2026-12-21 20:27:19,093 [    INFO] [77/101] sub-rat-78/sub-rat-78_ses-1.nwb: 1 issue
+2026-12-21 20:27:19,252 [    INFO] [78/101] sub-rat-32/sub-rat-32_ses-1.nwb: 1 issue
+2026-12-21 20:27:19,328 [    INFO] [79/101] sub-rat-82/sub-rat-82_ses-1.nwb: 1 issue
+2026-12-21 20:27:19,552 [    INFO] [80/101] sub-rat-66/sub-rat-66_ses-1.nwb: 1 issue
+2026-12-21 20:27:19,667 [    INFO] [81/101] sub-rat-50/sub-rat-50_ses-1.nwb: 1 issue
+2026-12-21 20:27:20,239 [    INFO] [82/101] sub-rat-66/sub-rat-66_ses-2.nwb: 1 issue
+2026-12-21 20:27:20,741 [    INFO] [83/101] sub-rat-66/sub-rat-66_ses-3.nwb: 1 issue
+2026-12-21 20:27:21,178 [    INFO] [84/101] sub-rat-40/sub-rat-40_ses-1.nwb: 1 issue
+2026-12-21 20:27:21,417 [    INFO] [85/101] sub-rat-83/sub-rat-83_ses-1.nwb: 1 issue
+2026-12-21 20:27:21,739 [    INFO] [86/101] sub-rat-62/sub-rat-62_ses-2.nwb: 1 issue
+2026-12-21 20:27:21,865 [    INFO] [87/101] sub-rat-62/sub-rat-62_ses-1.nwb: 1 issue
+2026-12-21 20:27:22,240 [    INFO] [88/101] sub-rat-21/sub-rat-21_ses-1.nwb: 1 issue
+2026-12-21 20:27:22,250 [    INFO] [89/101] sub-rat-43/sub-rat-43_ses-1.nwb: 1 issue
+2026-12-21 20:27:22,722 [    INFO] [90/101] sub-rat-17/sub-rat-17_ses-1.nwb: 1 issue
+2026-12-21 20:27:23,345 [    INFO] [91/101] sub-rat-46/sub-rat-46_ses-1.nwb: 1 issue
+2026-12-21 20:27:23,854 [    INFO] [92/101] sub-rat-2/sub-rat-2_ses-1.nwb: 1 issue
+2026-12-21 20:27:24,049 [    INFO] [93/101] sub-rat-41/sub-rat-41_ses-1.nwb: 1 issue
+2026-12-21 20:27:24,265 [    INFO] [94/101] sub-rat-5/sub-rat-5_ses-1.nwb: 1 issue
+2026-12-21 20:27:24,453 [    INFO] [95/101] sub-rat-47/sub-rat-47_ses-1.nwb: 1 issue
+2026-12-21 20:27:24,998 [    INFO] [96/101] sub-rat-60/sub-rat-60_ses-2.nwb: 1 issue
+2026-12-21 20:27:25,001 [    INFO] [97/101] sub-rat-60/sub-rat-60_ses-1.nwb: 1 issue
+2026-12-21 20:27:25,075 [    INFO] [98/101] sub-rat-51/sub-rat-51_ses-1.nwb: 1 issue
+2026-12-21 20:27:25,493 [    INFO] [99/101] sub-rat-53/sub-rat-53_ses-1.nwb: 1 issue
+2026-12-21 20:27:25,781 [    INFO] [100/101] sub-rat-10/sub-rat-10_ses-1.nwb: 1 issue
+2026-12-21 20:27:25,921 [    INFO] [101/101] sub-rat-24/sub-rat-24_ses-1.nwb: 1 issue
+2026-12-21 20:27:27,157 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 202
+By severity:
+  WARNING: 101
+  INFO: 101
+By validator:
+  dandi: 101
+  nwbinspector: 101
+By standard:
+  DANDI-LAYOUT: 101
+  N/A: 101
+2026-12-21 20:27:27,158 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.26.43Z-3785.log
+2026-12-21 20:27:27,919 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.27.27Z-27136.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
